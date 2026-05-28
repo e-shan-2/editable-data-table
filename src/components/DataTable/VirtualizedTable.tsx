@@ -1,8 +1,8 @@
 import { Box } from '@mui/material';
 import { useEffect, useMemo, useState } from 'react';
 import { List, type RowComponentProps } from 'react-window';
-import { useTable } from '../../context/TableContext';
-import type { TableRow } from '../../types/table';
+import { useTable } from '@/context/TableContext';
+import type { TableRow } from '@/types/table';
 import { EditableRow } from './EditableRow';
 
 const ROW_HEIGHT = 56;

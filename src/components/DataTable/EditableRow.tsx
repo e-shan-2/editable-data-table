@@ -3,8 +3,8 @@ import EditIcon from '@mui/icons-material/Edit';
 import RedoIcon from '@mui/icons-material/Undo';
 import SaveIcon from '@mui/icons-material/Save';
 import { Box, IconButton, TextField, Tooltip, Typography } from '@mui/material';
-import { GRID_TEMPLATE } from '../../constants/columns';
-import { useTable } from '../../context/TableContext';
+import { GRID_TEMPLATE } from '@/constants/columns';
+import { useTable } from '@/context/TableContext';
 import type { ColumnDef, EditableColumnId, TableRow } from '../../types/table';
 
 interface EditableRowProps {

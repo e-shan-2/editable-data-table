@@ -6,7 +6,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { ROW_COUNT, TABLE_COLUMNS } from '../constants/columns';
+import { ROW_COUNT, TABLE_COLUMNS } from '@/constants/columns';
 import type {
   EditableColumnId,
   FilterConfig,
@@ -15,9 +15,9 @@ import type {
   SortDirection,
   TableRow,
   ViewMode,
-} from '../types/table';
-import { generateTableData } from '../utils/dataGenerator';
-import { processRows } from '../utils/sortFilter';
+} from '@/types/table';
+import { generateTableData } from '@/utils/dataGenerator';
+import { processRows } from '@/utils/sortFilter';
 
 interface TableContextValue {
   columns: typeof TABLE_COLUMNS;

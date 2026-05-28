@@ -1,7 +1,7 @@
 import { CssBaseline, ThemeProvider, createTheme } from '@mui/material';
-import { DataTable } from './components/DataTable/DataTable';
-import { TableProvider, useTable } from './context/TableContext';
-import { useUnsavedChangesWarning } from './hooks/useUnsavedChangesWarning';
+import { DataTable } from '@/components/DataTable/DataTable';
+import { TableProvider, useTable } from '@/context/TableContext';
+import { useUnsavedChangesWarning } from '@/hooks/useUnsavedChangesWarning';
 
 const theme = createTheme({
   palette: {

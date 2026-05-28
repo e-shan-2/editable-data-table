@@ -1,4 +1,4 @@
-import type { ColumnDef } from '../types/table';
+import type { ColumnDef } from '@/types/table';
 
 export const TABLE_COLUMNS: ColumnDef[] = [
   { id: 'id', label: 'ID', type: 'text', width: '120px', sortable: false, filterable: false },

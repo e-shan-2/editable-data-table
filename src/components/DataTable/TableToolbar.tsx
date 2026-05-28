@@ -11,8 +11,8 @@ import {
   ToggleButtonGroup,
   Typography,
 } from '@mui/material';
-import { useTable } from '../../context/TableContext';
-import { exportToCsv } from '../../utils/csvExport';
+import { useTable } from '@/context/TableContext';
+import { exportToCsv } from '@/utils/csvExport';
 
 export function TableToolbar() {
   const {

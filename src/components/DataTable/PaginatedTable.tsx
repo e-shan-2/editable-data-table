@@ -1,6 +1,6 @@
 import { Box, Pagination, Typography } from '@mui/material';
 import { useEffect, useMemo, useState } from 'react';
-import { useTable } from '../../context/TableContext';
+import { useTable } from '@/context/TableContext';
 import { EditableRow } from './EditableRow';
 
 const ROWS_PER_PAGE = 25;

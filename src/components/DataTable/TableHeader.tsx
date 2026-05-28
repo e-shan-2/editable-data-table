@@ -1,9 +1,9 @@
 import ArrowDownwardIcon from '@mui/icons-material/ArrowDownward';
 import ArrowUpwardIcon from '@mui/icons-material/ArrowUpward';
 import { Box, IconButton, Typography } from '@mui/material';
-import { GRID_TEMPLATE } from '../../constants/columns';
-import { useTable } from '../../context/TableContext';
-import type { EditableColumnId } from '../../types/table';
+import { GRID_TEMPLATE } from '@/constants/columns';
+import { useTable } from '@/context/TableContext';
+import type { EditableColumnId } from '@/types/table';
 
 export function TableHeader() {
   const { columns, sorts, toggleSort } = useTable();

@@ -1,4 +1,4 @@
-import type { TableRow } from '../types/table';
+import type { TableRow } from '@/types/table';
 
 const FIRST_NAMES = [
   'Alex', 'Jordan', 'Taylor', 'Morgan', 'Casey', 'Riley', 'Jamie', 'Quinn',

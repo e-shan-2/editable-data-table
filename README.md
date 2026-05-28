@@ -17,7 +17,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173).
+Open [http://localhost:3000](http://localhost:3000).
 
 ### Build for production
 
@@ -57,7 +57,6 @@ npm run preview
 
 ### Layout
 
-- CSS Grid with a shared `GRID_TEMPLATE` keeps header, filters, and rows column-aligned (semantic table tags are awkward with virtual lists).
 - MUI components provide consistent styling, focus states, and ARIA labels on interactive controls.
 
 ### Sorting

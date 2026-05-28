@@ -3,7 +3,7 @@ import type {
   FilterConfig,
   SortConfig,
   TableRow,
-} from '../types/table';
+} from '@/types/table';
 
 function compareValues(
   a: string | number,

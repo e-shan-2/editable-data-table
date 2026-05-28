@@ -1,10 +1,10 @@
 import { Box, Paper } from '@mui/material';
-import { useTable } from '../../context/TableContext';
-import { PaginatedTable } from './PaginatedTable';
-import { TableFilters } from './TableFilters';
-import { TableHeader } from './TableHeader';
-import { TableToolbar } from './TableToolbar';
-import { VirtualizedTable } from './VirtualizedTable';
+import { useTable } from '@/context/TableContext';
+import { PaginatedTable } from '@/components/DataTable/PaginatedTable';
+import { TableFilters } from '@/components/DataTable/TableFilters';
+import { TableHeader } from '@/components/DataTable/TableHeader';
+import { TableToolbar } from '@/components/DataTable/TableToolbar';
+import { VirtualizedTable } from '@/components/DataTable/VirtualizedTable';
 
 export function DataTable() {
   const { viewMode } = useTable();

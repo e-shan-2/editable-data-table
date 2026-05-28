@@ -1,4 +1,4 @@
-import type { ColumnDef, TableRow } from '../types/table';
+import type { ColumnDef, TableRow } from '@/types/table';
 
 function escapeCsvValue(value: string | number): string {
   const str = String(value);

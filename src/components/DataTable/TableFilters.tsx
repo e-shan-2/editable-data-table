@@ -1,7 +1,7 @@
 import FilterAltOffIcon from '@mui/icons-material/FilterAltOff';
 import { Box, Button, TextField } from '@mui/material';
-import { useTable } from '../../context/TableContext';
-import type { EditableColumnId } from '../../types/table';
+import { useTable } from '@/context/TableContext';
+import type { EditableColumnId } from '@/types/table';
 
 export function TableFilters() {
   const { columns, filters, setFilter, clearFilters } = useTable();
